@@ -37,7 +37,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 
 ### Selected Papers
 
-#### Quantum Algorithms & Simulations
+##### Quantum Algorithms 
 
 - **Rapid mixing of quantum spin chains at any finite temperature**  
   Leeseok Kim  
@@ -48,7 +48,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
   [arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)
 
 
-#### Quantum Control
+##### Quantum Control
 
 - **High-order dynamical decoupling in the weak-coupling regime**  
   Leeseok Kim, Milad Marvian  
