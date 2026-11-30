@@ -24,35 +24,43 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a postdoctoral researcher at the University of New Mexico, based primarily in the Theoretical Division (T-4) at Los Alamos National Laboratory, where I work with [Luis Pedro García-Pintos](https://www.lpgarciapintos.com/). I completed my PhD in Computer Engineering at the University of New Mexico under the supervision of [Milad Marvian](http://www.unm.edu/~mmarvian/). Before that, I earned bachelor's degrees in Physics and Mathematics from Cornell University.
+I'm a postdoctoral researcher at the University of New Mexico, based primarily in the Theoretical Division (T-4) at Los Alamos National Laboratory, where I work with [Luis Pedro García-Pintos](https://www.lpgarciapintos.com/). I completed my PhD in Computer Engineering at the University of New Mexico under the supervision of [Milad Marvian](http://www.unm.edu/~mmarvian/). Before that, I earned bachelor's degrees in Physics and Mathematics from Cornell University. 
 
-
-
-
-I'm broadly interested in the theoretical aspects of quantum computing, particularly:
-
-- **Quantum algorithms:** State preparation (e.g., thermal states) and quantum simulation.
-- **Quantum control:** Robust control methods (e.g., dynamical decoupling) and optimal control.
-
-Some questions I enjoy thinking about:
-
-- How can we design more efficient quantum and classical algorithms for preparing, simulating, and learning quantum systems by exploiting their structures and physical properties?
-- What are the fundamental limitations of different classes of quantum protocols, and how can we overcome them?
-- How quickly do quantum systems thermalize, what governs their approach to equilibrium, and how can we accelerate this process?
-- How can we design more efficient control strategies to protect quantum systems from noise?
-
-
-I'm always open to collaborations and discussions. If you share similar interests or have ideas for potential collaborations, feel free to reach out!
-
-Email: leeseok [at] unm [dot] edu 
+I'm currently interested in a broad range of theoretical questions in quantum computing, from developing practical and efficient control methods to protect quantum systems from noise to designing quantum algorithms for thermal-state preparation and Hamiltonian simulation.
 
 <p>
-  <a href="https://scholar.google.com/citations?user=7pRV2MAl3wcC"
-     target="_blank" rel="noopener noreferrer">Google Scholar</a>
-  &nbsp; | &nbsp;
-  <a href="{{ '/assets/pdf/Leeseok_Kim_CV.pdf' | relative_url }}"
-     target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+  Email: leeseok [at] unm [dot] edu &nbsp;|&nbsp;
+  <a href="https://scholar.google.com/citations?user=7pRV2MAl3wcC" target="_blank" rel="noopener noreferrer">Google Scholar</a> &nbsp;|&nbsp;
+  <a href="{{ '/assets/pdf/Leeseok_Kim_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
 </p>
+
+
+### Selected Papers
+
+#### Quantum Algorithms & Simulations
+
+- **Rapid mixing of quantum spin chains at any finite temperature**  
+  Leeseok Kim  
+  [arXiv:2610.01190](https://arxiv.org/abs/2610.01190) (2026)
+
+- **Randomized product formulas beyond optimal deterministic scaling**  
+  Leeseok Kim, Luis Pedro García-Pintos  
+  [arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)
+
+
+#### Quantum Control
+
+- **High-order dynamical decoupling in the weak-coupling regime**  
+  Leeseok Kim, Milad Marvian  
+  [Physical Review Letters 137, 120801](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2) (2026), [[arXiv]](https://arxiv.org/abs/2602.05343)
+
+- **Faster Randomized Dynamical Decoupling**  
+  Changhao Yi, Leeseok Kim, Milad Marvian  
+  [Physical Review Letters 136, 010601](https://journals.aps.org/prl/abstract/10.1103/fk7j-y1vl) (2026), [[arXiv]](https://arxiv.org/abs/2409.18369)  
+  Presentations: QSim 2025 [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), SQuInT 2025  
+  Media coverage: [UNM Newsroom](https://news.unm.edu/news/unm-study-shows-randomization-can-improve-quantum-computer-performance-in-presence-of-noise), [Phys.org](https://phys.org/news/2026-05-randomization-quantum-presence-noise.html)
+
+
 
 ### News  
 
@@ -71,23 +79,3 @@ Email: leeseok [at] unm [dot] edu
 **Jun 2025** &nbsp;&emsp; I launched this website!
 
 {% enddetails %}
-
-### Selected Papers  
-
-**Rapid mixing of quantum spin chains at any finite temperature**  
-Leeseok Kim  
-[arXiv:2610.01190](https://arxiv.org/abs/2610.01190) (2026)  
-
-**Randomized product formulas beyond optimal deterministic scaling**  
-Leeseok Kim, Luis Pedro García-Pintos  
-[arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)  
-
-**High-order dynamical decoupling in the weak-coupling regime**  
-Leeseok Kim, Milad Marvian  
-[Physical Review Letters 137, 120801](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2) (2026), [[arXiv]](https://arxiv.org/abs/2602.05343)   
-
-**Faster Randomized Dynamical Decoupling**  
-Changhao Yi, Leeseok Kim, Milad Marvian  
-[Physical Review Letters 136, 010601](https://journals.aps.org/prl/abstract/10.1103/fk7j-y1vl) (2026), [[arXiv]](https://arxiv.org/abs/2409.18369)  
-Presentations: QSim 2025 [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), SQuInT 2025  
-Media coverage: [UNM Newsroom](https://news.unm.edu/news/unm-study-shows-randomization-can-improve-quantum-computer-performance-in-presence-of-noise), [Phys.org](https://phys.org/news/2026-05-randomization-quantum-presence-noise.html)
