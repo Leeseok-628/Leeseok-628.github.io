@@ -26,7 +26,23 @@ latest_posts:
 
 I'm a postdoctoral researcher at the University of New Mexico, based primarily in the Theoretical Division (T-4) at Los Alamos National Laboratory, where I work with [Luis Pedro García-Pintos](https://www.lpgarciapintos.com/). I completed my PhD in Computer Engineering at the University of New Mexico under the supervision of [Milad Marvian](http://www.unm.edu/~mmarvian/). Before that, I earned bachelor's degrees in Physics and Mathematics from Cornell University.
 
-These days, I mostly (though not exclusively) think about how quickly quantum systems thermalize and when randomization can improve quantum protocols. During my PhD, I focused on developing new ways to control quantum systems and protect them from noise. More broadly, I am interested in the theoretical aspects of quantum computing, including quantum algorithms, simulations, error suppression/correction, and open quantum systems.
+
+
+
+I'm broadly interested in the theoretical aspects of quantum computing, particularly:
+
+- **Quantum algorithms:** State preparation (e.g., thermal states) and quantum simulation.
+- **Quantum control:** Robust control methods (e.g., dynamical decoupling) and optimal control.
+
+Some questions I enjoy thinking about:
+
+- How can we design more efficient quantum and classical algorithms for preparing, simulating, and learning quantum systems by exploiting their structures and physical properties?
+- What are the fundamental limitations of different classes of quantum protocols, and how can we overcome them?
+- How quickly do quantum systems thermalize, what governs their approach to equilibrium, and how can we accelerate this process?
+- How can we design more efficient control strategies to protect quantum systems from noise?
+
+
+I'm always open to collaborations and discussions. If you share similar interests or have ideas for potential collaborations, feel free to reach out!
 
 Email: leeseok [at] unm [dot] edu 
 
