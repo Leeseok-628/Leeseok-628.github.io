@@ -68,7 +68,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 
 ### News  
 
-**Dec 2026** &emsp; Our two papers on dynamical decoupling have been accepted for a talk at **QIP 2027** as a merged submission!  
+**Dec 2026** &emsp; Our two papers on dynamical decoupling have been accepted for a talk at QIP 2027 as a merged submission!  
 
 **Sep 2026** &emsp; "High-order dynamical decoupling in the weak-coupling regime" is published in [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2).  
 
@@ -80,7 +80,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 
 {% details 2025 %}
 
-**Aug 2025** &emsp; I presented “Faster Randomized Dynamical Decoupling” at **QSim 2025** [[Recorded Talk](https://www.youtube.com/watch?t=1s&v=yHpMD2LK5gk)]  
+**Aug 2025** &emsp; I presented “Faster Randomized Dynamical Decoupling” at QSim 2025 [[Recorded Talk](https://www.youtube.com/watch?t=1s&v=yHpMD2LK5gk)]  
 
 **Jun 2025** &nbsp;&emsp; I launched this website!
 
