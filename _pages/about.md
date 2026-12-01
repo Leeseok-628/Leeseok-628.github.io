@@ -38,7 +38,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 ### Selected Papers 
 
 
-##### Quantum Algorithms 
+##### Quantum Algorithms  
 
 
 - **Rapid mixing of quantum spin chains at any finite temperature**  
@@ -47,25 +47,28 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 
 - **Randomized product formulas beyond optimal deterministic scaling**  
   Leeseok Kim, Luis Pedro García-Pintos  
-  [arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)
+  [arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)  
 
 
-##### Quantum Control 
+##### Quantum Control  
 
 
 - **High-order dynamical decoupling in the weak-coupling regime**  
   Leeseok Kim, Milad Marvian  
-  [Physical Review Letters 137, 120801](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2) (2026), [[arXiv]](https://arxiv.org/abs/2602.05343)
+  [Physical Review Letters 137, 120801](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2) (2026), [arXiv:2602.05343](https://arxiv.org/abs/2602.05343)  
+  **[QIP 2027](https://qipconference.org/2027/)** (accepted for a talk; merged with [arXiv:2409.18369](https://arxiv.org/abs/2409.18369)) 
 
 - **Faster Randomized Dynamical Decoupling**  
   Changhao Yi, Leeseok Kim, Milad Marvian  
-  [Physical Review Letters 136, 010601](https://journals.aps.org/prl/abstract/10.1103/fk7j-y1vl) (2026), [[arXiv]](https://arxiv.org/abs/2409.18369)  
-  Presentations: QSim 2025 [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), SQuInT 2025  
+  [Physical Review Letters 136, 010601](https://journals.aps.org/prl/abstract/10.1103/fk7j-y1vl) (2026), [arXiv:2409.18369](https://arxiv.org/abs/2409.18369)  
+  **[QIP 2027](https://qipconference.org/2027/)** (accepted for a talk; merged with [arXiv:2602.05343](https://arxiv.org/abs/2602.05343)), **[QSim 2025](https://qsim2025.qsimconference.org/)** [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), **[SQuInT 2025](https://squint.unm.edu/events/2025.html)**   
   Media coverage: [UNM Newsroom](https://news.unm.edu/news/unm-study-shows-randomization-can-improve-quantum-computer-performance-in-presence-of-noise), [Phys.org](https://phys.org/news/2026-05-randomization-quantum-presence-noise.html)
 
 
 
 ### News  
+
+**Dec 2026** &emsp; Our two papers on dynamical decoupling have been accepted for a talk at **QIP 2027** as a merged submission!  
 
 **Sep 2026** &emsp; "High-order dynamical decoupling in the weak-coupling regime" is published in [Physical Review Letters](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2).  
 
@@ -77,7 +80,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 
 {% details 2025 %}
 
-**Aug 2025** &emsp; I presented “Faster Randomized Dynamical Decoupling” at [QSim 2025](https://qsim2025.qsimconference.org/talk/faster-randomized-dynamical-decoupling/). [[Recorded Talk](https://www.youtube.com/watch?t=1s&v=yHpMD2LK5gk)]  
+**Aug 2025** &emsp; I presented “Faster Randomized Dynamical Decoupling” at **QSim 2025** [[Recorded Talk](https://www.youtube.com/watch?t=1s&v=yHpMD2LK5gk)]  
 
 **Jun 2025** &nbsp;&emsp; I launched this website!
 
