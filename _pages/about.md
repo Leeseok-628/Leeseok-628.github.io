@@ -56,12 +56,12 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 - **High-order dynamical decoupling in the weak-coupling regime**  
   Leeseok Kim, Milad Marvian  
   [Physical Review Letters 137, 120801](https://journals.aps.org/prl/abstract/10.1103/bvkl-8pq2) (2026), [arXiv:2602.05343](https://arxiv.org/abs/2602.05343)  
-  **[QIP 2027](https://qipconference.org/2027/)** (accepted for a talk; merged with [arXiv:2409.18369](https://arxiv.org/abs/2409.18369)) 
+  [QIP 2027](https://qipconference.org/2027/) (accepted for a talk; merged with [arXiv:2409.18369](https://arxiv.org/abs/2409.18369)) 
 
 - **Faster Randomized Dynamical Decoupling**  
   Changhao Yi, Leeseok Kim, Milad Marvian  
   [Physical Review Letters 136, 010601](https://journals.aps.org/prl/abstract/10.1103/fk7j-y1vl) (2026), [arXiv:2409.18369](https://arxiv.org/abs/2409.18369)  
-  **[QIP 2027](https://qipconference.org/2027/)** (accepted for a talk; merged with [arXiv:2602.05343](https://arxiv.org/abs/2602.05343)), **[QSim 2025](https://qsim2025.qsimconference.org/)** [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), **[SQuInT 2025](https://squint.unm.edu/events/2025.html)**   
+  [QIP 2027](https://qipconference.org/2027/) (accepted for a talk; merged with [arXiv:2602.05343](https://arxiv.org/abs/2602.05343)), [QSim 2025](https://qsim2025.qsimconference.org/) [[Recorded Talk]](https://www.youtube.com/watch?v=yHpMD2LK5gk&t=1s), [SQuInT 2025](https://squint.unm.edu/events/2025.html)   
   Media coverage: [UNM Newsroom](https://news.unm.edu/news/unm-study-shows-randomization-can-improve-quantum-computer-performance-in-presence-of-noise), [Phys.org](https://phys.org/news/2026-05-randomization-quantum-presence-noise.html)
 
 
