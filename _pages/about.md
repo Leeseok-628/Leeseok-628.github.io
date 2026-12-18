@@ -38,8 +38,12 @@ I'm currently interested in a broad range of theoretical questions in quantum co
 ### Selected Papers 
 
 
-##### Quantum Algorithms  
+#####  Algorithms for quantum systems  
 
+
+- **Optimal learning of quantum spin chains at any temperature**  
+  Leeseok Kim, Luis Pedro García-Pintos    
+  [arXiv:2612.29316](https://arxiv.org/abs/2612.29316) (2026)  
 
 - **Rapid mixing of quantum spin chains at any finite temperature**  
   Leeseok Kim  
@@ -50,7 +54,7 @@ I'm currently interested in a broad range of theoretical questions in quantum co
   [arXiv:2608.07720](https://arxiv.org/abs/2608.07720) (2026)  
 
 
-##### Quantum Control  
+##### Quantum control  
 
 
 - **High-order dynamical decoupling in the weak-coupling regime**  
